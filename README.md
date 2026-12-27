@@ -1,13 +1,13 @@
-# Yaş Çay Alım ve Müstahsil Takip Sistemi (SQL & SQLite)
+# Yaş Çay Alım ve Müstahsil Takip Sistemi (SQL Ödevi)
 
-Bu proje, yaş çay alım süreçlerini ve müstahsil kayıtlarını takip etmek için hazırlanmış 3 tablolu ilişkisel bir veritabanı tasarımıdır. Şema, örnek veriler ve 4 farklı `SELECT` sorgusu `cay_odev.sql` dosyasında yer alır; `calistir.py` ise Python'ın yerleşik `sqlite3` modülü ile `cay_veritabani.db` dosyasını oluşturup tüm sorguları terminalde başlıklarıyla birlikte yazdırır.
+Bu proje, veritabanı dersi dönem ödevi kapsamında hazırlanmış 3 tablolu ilişkisel bir SQL veritabanı uygulamasıdır. Yaş çay alım süreçlerindeki müstahsil bilgilerini, alım yerlerini ve yapılan çay teslimatlarını takip etmek amacıyla tasarlanmıştır.
 
 ## Dosya Yapısı
 
-- `cay_odev.sql`: Tablo tanımları (`CREATE TABLE`), örnek veriler (`INSERT`) ve 4 adet `SELECT` sorgusu.
-- `calistir.py`: `cay_odev.sql` dosyasını okuyarak `cay_veritabani.db` dosyasını oluşturan ve sorgu sonuçlarını hizalı tablo halinde yazdıran Python betiği.
-- `cay_veritabani.db`: `python calistir.py` çalıştırıldığında oluşturulan SQLite veritabanı dosyası.
-- `README.md`: Tablo yapısı, SQL kodları ve sorgu sonuç tabloları.
+- `cay_odev.sql`: `Mustahsiller`, `AlimYerleri` ve `CayAlimlari` tablolarının kurulum kodlarını (`CREATE TABLE`), örnek kayıtları (`INSERT`) ve 4 farklı `SELECT` sorgusunu içerir.
+- `calistir.py`: `cay_odev.sql` dosyasını çalıştırarak SQLite veritabanını oluşturan ve sorgu sonuçlarını terminalde tablo halinde gösteren Python scripti.
+- `cay_veritabani.db`: Kod çalıştırıldığında oluşan SQLite veritabanı dosyası.
+- `README.md`: Projenin açıklaması, tablo ilişkileri ve sorgu çıktılarının yer aldığı dosya.
 
 ## Tablo Yapısı
 
